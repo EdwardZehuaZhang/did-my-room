@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/banner.png" alt="My Room, by Edward Zhang" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 # my-room
 
 Browser-based multiplayer Gaussian splat virtual space with up to 100 anonymous users, third-person capsule avatars, and global text chat.
@@ -74,3 +80,21 @@ The Vite dev server proxies splat requests with `Accept-Encoding: identity` (con
 1. Import the repo on [railway.app](https://railway.app)
 2. Set `PORT` and `MAX_USERS` environment variables
 3. Deploy — `railway.toml` handles build config
+
+<!-- ez-footer:start -->
+---
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, built in Singapore" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/EdwardZehuaZhang">GitHub</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.kelin.studio">Kelin Studio</a>
+</p>
+
+<p align="center">
+  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a> in Singapore.</sub>
+</p>
+<!-- ez-footer:end -->
