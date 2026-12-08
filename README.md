@@ -85,7 +85,7 @@ The Vite dev server proxies splat requests with `Accept-Encoding: identity` (con
 ---
 
 <p align="center">
-  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, built in Singapore" width="100%"></a>
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, Creative Technologist" width="100%"></a>
 </p>
 
 <p align="center">
@@ -95,6 +95,6 @@ The Vite dev server proxies splat requests with `Accept-Encoding: identity` (con
 </p>
 
 <p align="center">
-  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a> in Singapore.</sub>
+  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a>.</sub>
 </p>
 <!-- ez-footer:end -->
